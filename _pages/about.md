@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: PhD in Mathematics · Differential Geometry· Mathematical Physics
+subtitle: PhD in Mathematics · Differential Geometry · Mathematical Physics
 
 profile:
   align: right
@@ -28,13 +28,13 @@ latest_posts:
 ---
 
 I am currently a fifth-year Ph.D. student working on index theory and QFT.
-I am interested in:
+I am interested in the following topics:
 
-- **Loop space geometry and the Stolz conjecture**;
+- **The Stolz conjecture**;
 - **Higher geometric structures and quantization**;
-- **CFT and elliptic cohomology**.
+- **Chiral differential operators**.
 
-[Google Scholar](https://scholar.google.com/citations?user=1j_zvZcAAAAJ&hl=zh-CN)
+I am currently looking for a postdoctoral position!
 
 ## short CV
 

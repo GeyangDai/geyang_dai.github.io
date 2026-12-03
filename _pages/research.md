@@ -6,9 +6,10 @@ nav: true
 nav_order: 1
 ---
 
-My research lies at 1d/2d QFT and index theory.
-I am especially interested in topics about Witten genus and Stolz conjecture.
-Here are two formulas which may explain many things in index theory.
+My research lies at the intersection of one- and two-dimensional QFT and index theory.
+I am especially interested in the Witten genus and the Stolz conjecture.
+
+My adventure starts with the derivation of the Atiyah-Singer index theorem using the localization formula on loop space.
 
 <div class="formula-showcase" markdown="1">
 
