@@ -7,7 +7,7 @@ first_name: Geyang
 middle_name: 
 last_name: Dai
 contact_note: >
-  You can even add a little note about which of these is the best way to reach you.
+  <span class="personal-motto" lang="zh-Hant">得失寸心知</span>
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
 footer_text: >
