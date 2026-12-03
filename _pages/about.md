@@ -15,7 +15,7 @@ profile:
     <p>Email: <a href="mailto:geyang.dai@u.nus.edu">geyang.dai@u.nus.edu</a></p>
 
 selected_papers: false # publications are included manually below with a custom heading
-social: true # includes social icons at the bottom of the page
+social: false # set to true to restore the footer icons
 
 announcements:
   enabled: false # includes a list of news items

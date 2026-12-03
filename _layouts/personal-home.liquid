@@ -15,9 +15,11 @@ layout: default
   </header>
   <article>
     <div class="home-content clearfix">{{ content }}</div>
-    {% if page.social %}
+    {% if page.social or site.contact_note %}
       <div class="social">
-        <div class="contact-icons">{% social_links %}</div>
+        {% if page.social %}
+          <div class="contact-icons">{% social_links %}</div>
+        {% endif %}
         <div class="contact-note">{{ site.contact_note }}</div>
       </div>
     {% endif %}
