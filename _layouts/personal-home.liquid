@@ -1,0 +1,25 @@
+---
+layout: default
+---
+<link rel="stylesheet" href="{{ '/assets/css/personal-home.css' | relative_url | bust_file_cache }}">
+<div class="post personal-home">
+  <header class="post-header">
+    <h1 class="post-title">
+      <span class="english-name">{{ site.first_name }}{% if site.middle_name != blank %} {{ site.middle_name }}{% endif %} {{ site.last_name }}</span>
+      <span class="chinese-name" lang="zh-Hans">（{{ page.chinese_name }}）</span>
+    </h1>
+    <p class="desc">{{ page.subtitle }}</p>
+    {% if page.profile.more_info %}
+      <div class="home-contact">{{ page.profile.more_info }}</div>
+    {% endif %}
+  </header>
+  <article>
+    <div class="home-content clearfix">{{ content }}</div>
+    {% if page.social %}
+      <div class="social">
+        <div class="contact-icons">{% social_links %}</div>
+        <div class="contact-note">{{ site.contact_note }}</div>
+      </div>
+    {% endif %}
+  </article>
+</div>

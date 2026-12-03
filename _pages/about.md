@@ -1,5 +1,6 @@
 ---
-layout: about
+layout: personal-home
+chinese_name: 戴阁洋
 title: about
 permalink: /
 subtitle: PhD in Mathematics · Differential Geometry · Mathematical Physics
@@ -44,26 +45,3 @@ I am currently looking for a postdoctoral position!
 ## publications
 
 {% include selected_papers.liquid %}
-<style>
-@font-face {
-  font-family: "Personal Motto";
-  src: url("{{ '/assets/fonts/motto-ma-shan-zheng.ttf' | relative_url }}") format("truetype");
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-}
-.personal-motto {
-  display: inline-block;
-  margin-top: 0.75rem;
-  font-family: "Personal Motto", "STKaiti", "KaiTi", serif;
-  font-size: clamp(1.75rem, 4vw, 2.25rem);
-  font-weight: 400;
-  line-height: 1.6;
-  letter-spacing: 0.18em;
-  text-indent: 0.18em;
-  color: var(--global-text-color);
-}
-.post-title {
-  font-weight: 700;
-}
-</style>

@@ -1,0 +1,172 @@
+---
+---
+@font-face {
+  font-family: "Personal Calligraphy";
+  src: url("{{ '/assets/fonts/motto-ma-shan-zheng.ttf' | relative_url }}?v=2") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+.personal-home {
+  padding-bottom: 1.5rem;
+}
+
+.personal-home .post-header {
+  margin-bottom: 1.75rem;
+}
+
+.personal-home .post-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.65rem;
+  margin-bottom: 0.6rem;
+  font-size: clamp(2rem, 4vw, 2.4rem);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.personal-home .english-name,
+.personal-home .chinese-name {
+  white-space: nowrap;
+}
+
+.personal-home .chinese-name,
+.personal-home .personal-motto {
+  font-family: "Personal Calligraphy", "STKaiti", "KaiTi", serif;
+  font-weight: 400;
+  color: var(--global-text-color);
+}
+
+.personal-home .chinese-name {
+  font-size: 0.85em;
+  letter-spacing: 0.04em;
+}
+
+.personal-home .desc {
+  margin: 0 0 0.75rem;
+  line-height: 1.65;
+}
+
+.personal-home .home-contact {
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: var(--global-text-color-light);
+}
+
+.personal-home .home-contact p {
+  display: inline;
+  margin: 0;
+}
+
+.personal-home .home-contact p + p::before {
+  content: "\00b7";
+  margin: 0 0.55em;
+}
+
+.personal-home .home-contact p:last-child {
+  display: block;
+  margin-top: 0.15rem;
+}
+
+.personal-home .home-contact p:last-child::before {
+  content: none;
+}
+
+.personal-home .home-contact a {
+  overflow-wrap: anywhere;
+}
+
+.personal-home .home-content {
+  line-height: 1.75;
+}
+
+.personal-home .home-content > p {
+  margin-bottom: 0.9rem;
+}
+
+.personal-home .home-content > ul {
+  padding-left: 1.3rem;
+  margin: 0.6rem 0 1.15rem;
+}
+
+.personal-home .home-content > ul > li {
+  margin-bottom: 0.3rem;
+}
+
+.personal-home .home-content > h2 {
+  margin: 1.75rem 0 0.85rem;
+  font-size: 1.4rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.personal-home .publications ol.bibliography li {
+  margin-bottom: 1.35rem;
+}
+
+.personal-home .social {
+  margin-top: 1.8rem;
+}
+
+.personal-home .social .contact-icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 1.9rem;
+  line-height: 1.3;
+}
+
+.personal-home .social .contact-icons a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.3rem;
+}
+
+.personal-home .social .contact-icons svg,
+.personal-home .social .contact-icons img {
+  width: 1.9rem;
+  height: 1.9rem;
+  margin: 0;
+}
+
+.personal-home .personal-motto {
+  display: inline-block;
+  margin-top: 0.75rem;
+  font-size: clamp(1.75rem, 4vw, 2.25rem);
+  line-height: 1.6;
+  letter-spacing: 0.18em;
+  text-indent: 0.18em;
+}
+
+@media (max-width: 575px) {
+  .personal-home .post-header {
+    margin-bottom: 1.4rem;
+  }
+
+  .personal-home .post-title {
+    gap: 0.2rem 0.3rem;
+    font-size: 1.9rem;
+  }
+
+  .personal-home .chinese-name {
+    font-size: 0.8em;
+  }
+
+  .personal-home .home-contact p {
+    display: block;
+  }
+
+  .personal-home .home-contact p + p::before {
+    content: none;
+  }
+
+  .personal-home .home-content > h2 {
+    font-size: 1.3rem;
+  }
+}
