@@ -13,6 +13,8 @@ To be updated.
 
 ## Past Talks
 
+- **Index Theory and the Witten Genus**, BIMSA Lecture, Beijing Institute of Mathematical Sciences and Applications (BIMSA), November 11, 2026. [Event page](https://www.bimsa.cn/talk/61228.html)
+
 - **From Loop Spaces to Double Loop Spaces: Elliptic Atiyah-Witten Formulae and Positive Energy Representations**, Elliptic objects, von Neumann algebras, and Functorial Field Theory, Bernoulli Center, EPFL, July 14, 2026. [Event page](https://bernoulli.epfl.ch/programs/elliptic-objects-von-neumann-algebras-and-functorial-field-theory/)
 
 - **Elliptic Chern Characters and Elliptic Atiyah-Witten Formula**, Lie Group/Quantum Mathematics Seminar, Rutgers University, February 20, 2026. [Event page](https://sites.math.rutgers.edu/~yzhuang/rci/math/lie-quantum.html)
