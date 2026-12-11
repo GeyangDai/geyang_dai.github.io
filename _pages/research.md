@@ -31,14 +31,14 @@ nav_order: 1
     <h2>Elliptic index theory on loop spaces</h2>
     <p>With Fei Han, I construct an elliptic Chern character on the free loop space and an elliptic Bismut–Chern refinement on the double loop space. The construction starts from a connection on a principal bundle and a positive-energy representation of its loop group.</p>
     <p>Our elliptic Atiyah–Witten formula relates double-loop holonomy to Pfaffian sections. For <i>G</i> = Spin(2<i>n</i>), holonomies associated with four virtual level-one representations match, on the gauged polystable locus, the Pfaffian sections for the four spin structures on an elliptic curve.</p>
-    <a href="https://arxiv.org/abs/2601.18126">Elliptic Chern Characters and Elliptic Atiyah–Witten Formula <span aria-hidden="true">↗</span></a>
+    <a href="https://arxiv.org/abs/2601.18126">Elliptic Chern Characters and Elliptic Atiyah–Witten Formula</a>
   </section>
 
   <section class="gd-research-topic" id="chern-simons">
     <p class="gd-research-label">02 / Preprint</p>
     <h2>Geometric quantization of Chern–Simons theory</h2>
     <p>With Ruiming Liang and Yang Zhang, I prove a genus-one quantization-commutes-with-reduction theorem for Chern–Simons gauge theory. For the groups covered by the theorem, restriction identifies gauge-invariant holomorphic sections of the Chern–Simons line with genus-one conformal blocks.</p>
-    <a href="https://arxiv.org/abs/2601.09666">Quantization Commutes with Reduction of Chern–Simons Gauge Theory <span aria-hidden="true">↗</span></a>
+    <a href="https://arxiv.org/abs/2601.09666">Quantization Commutes with Reduction of Chern–Simons Gauge Theory</a>
   </section>
 
   <aside class="gd-research-bridge" aria-label="Connection between the preprints">
@@ -55,7 +55,7 @@ nav_order: 1
     <h2>Chiral differential operators and loop-space spinors</h2>
     <p>I am comparing Gelfand–Kazhdan descent with explicit coordinate constructions of chiral differential operators. A concrete question is how the closed two-form data in descent appears in the local transition maps.</p>
     <p>I am also investigating chiral models for spinors on loop space. The next step is to identify a candidate Dirac–Ramond operator and determine what its square measures. The Witten genus and the Stolz conjecture motivate this direction.</p>
-    <a href="https://www.bimsa.cn/zh-CN/talk/61228.html">Related talk: Index Theory and the Witten Genus <span aria-hidden="true">↗</span></a>
+    <a href="https://www.bimsa.cn/zh-CN/talk/61228.html">Related talk: Index Theory and the Witten Genus</a>
   </section>
 
   <section class="gd-research-topic gd-research-formulas" aria-labelledby="localization-motif">
