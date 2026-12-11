@@ -3,7 +3,7 @@ layout: personal-home
 chinese_name: 戴阁洋
 title: about
 permalink: /
-subtitle: PhD in Mathematics · Differential Geometry · Mathematical Physics
+subtitle: PhD Candidate in Mathematics · Differential Geometry · Mathematical Physics
 
 profile:
   align: right
@@ -28,20 +28,19 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am currently a fifth-year Ph.D. student working on index theory and QFT.
-I am interested in the following topics:
+I am a PhD candidate in mathematics at the National University of Singapore, advised by Fei Han. I work on index theory and mathematical physics, with a focus on elliptic invariants of loop spaces, Chern–Simons quantization, and chiral differential operators.
 
-- **The Stolz conjecture**;
-- **Higher geometric structures and quantization**;
-- **Chiral differential operators**.
+My current work asks how chiral algebra can model spinors and Dirac operators on loop space, motivated by the Witten genus and the Stolz conjecture.
 
-I am currently looking for a postdoctoral position!
+[Explore my research →]({{ '/research/' | relative_url }}) · [Talks]({{ '/talks/' | relative_url }})
 
-## short CV
+I am currently looking for a postdoctoral position.
+
+## Short CV
 
 - **2022-present** Ph.D. candidate in Mathematics, National University of Singapore.
 - **2018-2022** B.Sc. in Mathematics and Applied Mathematics, Nanjing University.
 
-## publications
+## Preprints
 
 {% include selected_papers.liquid %}
